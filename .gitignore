@@ -1,0 +1,15 @@
+# Binary model weights and packed directories
+*.bin
+*.gguf
+*.safetensors
+packed_rkp4/
+dspark/
+tokenizer.json
+
+# Compiled binaries & build artifacts
+minicpm5_15b_npu
+convert_experts_to_rkp4
+*.o
+__pycache__/
+*.pyc
+logs/
