@@ -3,7 +3,6 @@
 在 **Rockchip RK3588 / RK3588S（16 GB RAM）** 上部署 **`openbmb/MiniCPM5-15B-A2.5B`** 與 **`DSpark`** 多分支推測解碼（Tree Speculative Decoding）的獨立邊緣推論引擎、離線量化打包工具與 Ollama 相容 HTTP 串流轉接層。
 
 - 🤗 **預打包權重下載（免自行轉檔，8.6 GB）**：https://huggingface.co/Liao00a00/MiniCPM5-15B-A2.5B-RK3588-RKP4
-- 🚗 **實際應用專案（AMSC AI 智慧座艙）**：https://github.com/keys-lll/amsc-ai ｜ [線上展示網站](https://keys-lll.github.io/amsc-ai/)
 - 📜 **開源授權**：[Apache License 2.0](LICENSE)（推論引擎、打包腳本與上游 MiniCPM5 / DSpark 模型權重皆為 Apache-2.0）
 
 ---
